@@ -53,7 +53,7 @@ date,direction,amount_usd,party,category,note
 2026-06-03,in,1.00,losuler,sponsorship,Monthly sponsorship
 2026-06-14,in,3.00,ctrueden,sponsorship,Monthly sponsorship
 2026-06-16,out,12.00,GitHub,infrastructure,GitHub Team plan
-2026-07-01,in,24.00,Synergy,sponsorship,Cover running costs
+2026-07-01,in,130.94,Synergy,sponsorship,Cover running costs
 2026-07-03,in,1.00,losuler,sponsorship,Monthly sponsorship
 2026-07-14,in,3.00,ctrueden,sponsorship,Monthly sponsorship
 2026-07-16,out,12.00,GitHub,infrastructure,GitHub Team plan
@@ -62,3 +62,21 @@ date,direction,amount_usd,party,category,note
 2026-08-14,in,3.00,ctrueden,sponsorship,Monthly sponsorship
 2026-08-16,out,106.94,Apple,infrastructure,Apple Developer Program. GBP 79.00 at 1.3537
 2026-08-16,out,12.00,GitHub,infrastructure,GitHub Team plan
+2026-09-03,in,1.00,losuler,sponsorship,Monthly sponsorship
+2026-09-14,in,3.00,ctrueden,sponsorship,Monthly sponsorship
+2026-09-16,out,8.00,GitHub,infrastructure,GitHub Team plan
+2026-10-01,in,41.76,Synergy,sponsorship,Cover running costs
+2026-10-03,in,1.00,losuler,sponsorship,Monthly sponsorship
+2026-10-06,in,1.00,diasgarcia,sponsorship,One-time sponsorship
+2026-10-14,in,3.00,ctrueden,sponsorship,Monthly sponsorship
+2026-10-17,out,9.60,GitHub,infrastructure,GitHub Team plan
+2026-10-23,in,100.00,shervinemami,sponsorship,One-time sponsorship
+2026-11-03,in,1.00,losuler,sponsorship,Monthly sponsorship
+2026-11-14,in,3.00,ctrueden,sponsorship,Monthly sponsorship
+2026-11-16,out,9.60,GitHub,infrastructure,GitHub Team plan
+2026-12-03,in,100.00,anderbry1,sponsorship,One-time sponsorship
+2026-12-03,in,1.00,losuler,sponsorship,Monthly sponsorship
+2026-12-06,in,20.00,patelsp,sponsorship,One-time sponsorship
+2026-12-14,in,3.00,ctrueden,sponsorship,Monthly sponsorship
+2026-12-15,out,0.16,GitHub,infrastructure,GitHub charge (not itemized)
+2026-12-16,out,14.40,GitHub,infrastructure,GitHub Team plan
